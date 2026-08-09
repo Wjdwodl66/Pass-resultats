@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DEMO — PASS Résultats</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f5f7fb;color:#13284b}
+.demo{background:#fff3cd;color:#765b00;text-align:center;padding:10px;font-weight:700;font-size:14px}
+header{height:76px;background:white;border-bottom:1px solid #ddd;display:flex;align-items:center;padding:0 28px;gap:20px}
+.logo{font-weight:800;font-size:20px}.logo span{font-size:12px;font-weight:500;display:block}
+.wrap{display:flex;min-height:calc(100vh - 116px)}
+nav{width:230px;background:#062957;color:white;padding:22px 12px}
+nav div{padding:14px 16px;border-radius:7px;margin:5px 0}.active{background:#0877d9;font-weight:700}
+main{padding:30px;max-width:1250px;width:100%;margin:auto}
+h1{margin:0 0 24px;font-size:28px}.tabs{display:flex;gap:28px;border-bottom:1px solid #ddd;margin-bottom:22px}.tabs span{padding:12px 4px}.sel{color:#0877d9;border-bottom:3px solid #0877d9;font-weight:700}
+.info,.card{background:white;border:1px solid #dfe4eb;border-radius:10px;padding:20px;margin-bottom:18px}
+.info{display:grid;grid-template-columns:2fr 1fr 1fr;gap:20px}
+.layout{display:grid;grid-template-columns:1fr 320px;gap:18px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:11px;border:1px solid #dfe4eb;text-align:left}th{background:#f7f9fc}td:last-child{text-align:center;color:#087a42;font-weight:700}
+.big{font-size:24px;font-weight:800;color:#0877d9}.green{color:#008448;font-size:20px;font-weight:800}.orange{color:#e66a00;font-size:20px;font-weight:800}
+.note{background:#eef7ff;border:1px solid #b9dafa;padding:14px;border-radius:7px;margin-top:15px;font-size:13px}
+@media(max-width:800px){nav{display:none}.layout,.info{grid-template-columns:1fr}main{padding:18px}table{font-size:12px}}
+</style>
+</head>
+<body>
+
+<header><div class="logo">Université Sorbonne Paris Nord<span>Simulation d'interface ENT</span></div><div style="margin-left:auto">🔔　▦　👤 Jay JUNG　⌄</div></header>
+<div class="wrap">
+<nav>
+<div>⌂　Accueil</div><div>✉　Messagerie</div><div>▣　Emploi du temps</div><div>▤　Mes enseignements</div>
+<div class="active">▥　Notes & résultats</div><div>✎　Inscriptions</div><div>▱　Scolarité</div><div>▤　Documents</div>
+</nav>
+<main>
+<div style="color:#0877d9;font-size:13px;margin-bottom:8px">Accueil　›　Notes & résultats　›　Résultats</div>
+<h1>Notes & résultats</h1>
+<div class="tabs"><span>Mes notes</span><span class="sel">Résultats</span><span>Relevés de notes</span></div>
+
+<div class="info">
+<div><b>Formation</b><br><br>PASS (Parcours d’Accès Spécifique Santé)</div>
+<div><b>Année universitaire</b><br><br>2025 - 2026</div>
+<div><b>N° étudiant</b><br><br>DEMO-1254821</div>
+</div>
+
+<div class="layout">
+<section class="card">
+<h3>Détail des résultats</h3>
+<table>
+<tr><th>UE</th><th>Enseignements</th><th>Note /20</th><th>ECTS</th><th>Résultat</th></tr>
+<tr><td>UE 1</td><td>Chimie</td><td>12.80</td><td>5</td><td>ADMIS</td></tr>
+<tr><td>UE 2</td><td>Biochimie</td><td>14.60</td><td>5</td><td>ADMIS</td></tr>
+<tr><td>UE 3</td><td>Biologie cellulaire</td><td>15.40</td><td>5</td><td>ADMIS</td></tr>
+<tr><td>UE 4</td><td>Physique</td><td>11.90</td><td>5</td><td>ADMIS</td></tr>
+<tr><td>UE 5</td><td>Histologie / Embryologie</td><td>15.10</td><td>5</td><td>ADMIS</td></tr>
+<tr><td>UE 6</td><td>Santé publique</td><td>13.70</td><td>5</td><td>ADMIS</td></tr>
+<tr><td>UE 7</td><td>Anatomie / Physiologie</td><td>15.60</td><td>5</td><td>ADMIS</td></tr>
+<tr><td>UE 8</td><td>Sciences humaines et sociales</td><td>14.20</td><td>5</td><td>ADMIS</td></tr>
+<tr><td>UE 9</td><td>Anglais</td><td>16.30</td><td>2</td><td>ADMIS</td></tr>
+<tr><td>Mineure</td><td>Discipline associée</td><td>13.00</td><td>10</td><td>ADMIS</td></tr>
+</table>
+<div class="note"><b>ⓘ</b> Simulation à des fins d’illustration uniquement — ce résultat n’est pas un document universitaire officiel.</div>
+</section>
+
+<aside>
+<div class="card"><h3>Résultat global de l'année</h3>
+<p>Moyenne générale /20</p><div class="big">≈ 14.00</div>
+<p>Total ECTS acquis</p><div class="big">60 / 60</div>
+<p>Résultat</p><div class="green">VALIDÉ</div></div>
+
+<div class="card"><h3>Classement — simulation</h3>
+<p>Classement PASS</p><div class="big">79 / 355</div>
+<p>Filière Médecine</p><div class="big">79 / 680</div></div>
+
+<div class="card"><h3>Décision d’orientation — simulation</h3>
+<p>Filière demandée n°1 :</p><div style="font-size:19px;font-weight:800">MÉDECINE</div>
+<p>Résultat :</p><div class="orange">EN ATTENTE</div>
+<p style="font-size:13px">Résultat fictif : une place pourrait être proposée selon les désistements.</p>
+</div>
+</aside>
+</div>
+</main></div>
+</body></html>
